@@ -1,0 +1,29 @@
+﻿@page
+@model Razor_Pages.Pages.ankertModel
+@{
+}
+
+<h2>演習2,アンケート</h2>
+<p>@Model.ResponseMessage</p>
+
+<div class="border border-Secondary rounded p-4 shadow-sm bg-secondary">
+    <form method="post">
+        <div class="d-flex justify-content-center">
+            <div class=" mb-3">
+                @if (@Model.IsAction)
+                {
+                    <div class="row">
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="First name" aria-label="First name" asp-for="FirstName" />
+                        </div>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="Last name" aria-label="Last name" asp-for="LastName" />
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success" style="margin-top:10px;">送信する</button>
+                }
+            </div>
+        </div>
+
+    </form>
+</div>
